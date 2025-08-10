@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator1</title>
+    <link rel="stylesheet" href="style1.css">
+  </head>
+  <body>
+    <form class="calculator">
+      <div class="form-group">
+        <input type="text">
+         </div>
+        <div class="form-group">
+          <button type="button" onclick="sumvalue('%')">%</button>
+          <button type="button" onclick="clearval()">C</button>
+          <button type="button" onclick="deletevalue()">DEl</button>
+          <button type="button" onclick="sumvalue('/')">/</button>
+        </div>
+        <div class="form-group">
+          <button type="button" onclick="sumvalue('1')">1</button>
+          <button type="button" onclick="sumvalue('2')">2</button>
+          <button type="button" onclick="sumvalue('3')">3</button>
+          <button type="button" onclick="sumvalue('+')">+</button>
+        </div>
+        <div class="form-group">
+          <button type="button" onclick="sumvalue('4')">4</button>
+          <button type="button" onclick="sumvalue('5')">5</button>
+          <button type="button" onclick="sumvalue('6')">6</button>
+          <button type="button" onclick="sumvalue('-')">-</button>
+        </div>
+        <div class="form-group">
+          <button type="button" onclick="sumvalue('7')">7</button>
+          <button type="button" onclick="sumvalue('8')">8</button>
+          <button type="button" onclick="sumvalue('9')">9</button>
+          <button type="button" onclick="sumvalue('*')">*</button>
+        </div>
+        <div class="form-group">
+          <button type="button" onclick="sumvalue('00')">00</button>
+          <button type="button" onclick="sumvalue('0')">0</button>
+          <button type="button" onclick="sumvalue('.')">.</button>
+          <button type="button" class="evaluate" onclick="evaluateval()">=</button>
+        </div>
+     
+    </form>
+    <script>
+      let input=document.querySelector("input")
+      
+      function sumvalue(elementval){
+          input.value+=elementval
+      }
+      function clearval(){
+        input.value=" "
+      }
+      function deletevalue(){
+        input.value=input.value.slice(0,input.value.length-1)
+      }
+      function evaluateval(){
+               input.value=eval(input.value)
+      }
+
+    </script>
+  </body>
+</html>
